@@ -82,7 +82,6 @@ function Header({ menuOpen, setMenuOpen }) {
             </a>
           ))}
           <a className="link nav-more" href="#/calendar" onClick={() => setMenuOpen(false)}>Calendar</a>
-          <a className="link nav-more" href="#/coaches" onClick={() => setMenuOpen(false)}>Coaches</a>
           <a className="link nav-more" href="#/sponsors" onClick={() => setMenuOpen(false)}>Sponsors</a>
           <a className="link nav-more" href="#/faqs" onClick={() => setMenuOpen(false)}>FAQs</a>
           <a className="link nav-more" href="#/contact" onClick={() => setMenuOpen(false)}>Contact</a>

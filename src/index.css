@@ -131,6 +131,7 @@ header {
   color: var(--muted);
   text-transform: uppercase;
   padding: 12px 0;
+  white-space: nowrap;
 }
 .nav-links a.link:hover { color: #fff; }
 .nav-cta, .nav-toggle, .nav-more { display: none; }

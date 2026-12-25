@@ -11,7 +11,8 @@ export const NAV = [
   { href: '#/high-school', label: 'High School' },
   { href: '#/training', label: 'Training' },
   { href: '#/club', label: 'Club' },
-  { href: '#/about', label: 'About' },
+  { href: '#/about', label: 'The Maroon Way' },
+  { href: '#/coaches', label: 'Coaches' },
   { href: '#/news', label: 'News' },
 ]
 
