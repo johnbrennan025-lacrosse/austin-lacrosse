@@ -241,23 +241,24 @@ function Spring({ onOpenFlyer }) {
         </div>
         <div className="divisions">
           {DIVISIONS.map((div) => (
-            <button
-              key={div.id}
-              type="button"
-              className={`division ${div.tone}${active === div.id ? ' active' : ''} reveal`}
-              onClick={() => setActive(div.id)}
-              aria-pressed={active === div.id}
-            >
-              <div className="div-top">
-                <span className="age">{div.grades}</span>
-                <span className="fee">{div.fee}</span>
-              </div>
-              <div className="fmt">{div.name}</div>
-              <p>{div.blurb}</p>
-              <p className="div-meta">
-                {div.field} · {div.days} · {div.time}
-              </p>
-            </button>
+            <div className="reveal" key={div.id}>
+              <button
+                type="button"
+                className={`division ${div.tone}${active === div.id ? ' active' : ''}`}
+                onClick={() => setActive(div.id)}
+                aria-pressed={active === div.id}
+              >
+                <div className="div-top">
+                  <span className="age">{div.grades}</span>
+                  <span className="fee">{div.fee}</span>
+                </div>
+                <div className="fmt">{div.name}</div>
+                <p>{div.blurb}</p>
+                <p className="div-meta">
+                  {div.field} · {div.days} · {div.time}
+                </p>
+              </button>
+            </div>
           ))}
         </div>
         <p className="division-note">
