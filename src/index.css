@@ -663,7 +663,10 @@ h2.title + .lead, h2.title + .spring-lead { margin-top: 0; }
   text-align: center;
 }
 .lonestar-badge img {
-  width: min(220px, 100%);
+  width: min(240px, 100%);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   margin: 0 auto;
   border-radius: 12px;
   background: #fff;
