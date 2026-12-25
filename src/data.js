@@ -7,11 +7,11 @@ export const WINTER_FAST_SIGNUP =
 export const CORNER_STORE = 'https://austinlacrosse.secondslide.io/'
 
 export const NAV = [
+  { href: '#/about', label: 'The Maroon Way' },
   { href: '#/youth', label: 'Youth' },
   { href: '#/high-school', label: 'High School' },
   { href: '#/training', label: 'Training' },
   { href: '#/club', label: 'Club' },
-  { href: '#/about', label: 'The Maroon Way' },
   { href: '#/coaches', label: 'Coaches' },
   { href: '#/news', label: 'News' },
 ]
