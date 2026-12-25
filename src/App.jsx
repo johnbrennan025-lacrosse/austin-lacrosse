@@ -906,7 +906,7 @@ function ClubPage() {
             </a>
           </div>
           <div className="lonestar-badge">
-            <img src="/assets/lonestars-austin-logo.png" alt="The Lonestars Austin badge" />
+            <img src="/assets/lonestars-austin-logo.jpg" alt="The Lonestars Austin badge" />
             <p>Lonestars Austin</p>
           </div>
         </div>
