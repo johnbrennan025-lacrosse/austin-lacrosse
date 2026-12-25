@@ -691,12 +691,12 @@ function FlyerModal({ flyer, onClose }) {
   )
 }
 
-function PageHero({ kicker, title, subtitle, copy }) {
+function PageHero({ kicker, title, subtitle, copy, maroonTitle }) {
   return (
     <section className="page-hero">
       <div className="wrap">
         {kicker ? <p className="kicker">{kicker}</p> : null}
-        <h1 className="display">{title}</h1>
+        <h1 className="display">{maroonTitle ? <span className="maroon">{title}</span> : title}</h1>
         {subtitle ? <p className="page-hero-subtitle">{subtitle}</p> : null}
         {copy ? <p className="lead">{copy}</p> : null}
       </div>
@@ -1010,6 +1010,7 @@ function PageBody({ page, onOpenFlyer }) {
       <>
         <PageHero
           title="The Maroon Way"
+          maroonTitle
           subtitle="About the Austin Maroons Lacrosse Program"
           copy="Loyalty, Tradition, and Toughness, and the youth training philosophy behind them."
         />
