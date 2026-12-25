@@ -131,6 +131,7 @@ header {
   color: var(--muted);
   text-transform: uppercase;
   padding: 12px 0;
+  white-space: nowrap;
 }
 .nav-links a.link:hover { color: #fff; }
 .nav-cta, .nav-toggle, .nav-more { display: none; }
@@ -935,6 +936,13 @@ footer { background: #060607; border-top: 1px solid var(--line-soft); padding: 7
 
 .page-hero { padding: 56px 0 8px; }
 .page-hero h1 { font-size: clamp(48px, 8vw, 84px); margin-bottom: 16px; }
+.page-hero-subtitle {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  max-width: 40ch;
+}
 .page-hero + .section,
 .page-hero + .spring { padding-top: 36px; }
 .lonestar-band.page-band { margin-top: 0; }

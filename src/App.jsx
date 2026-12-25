@@ -82,7 +82,6 @@ function Header({ menuOpen, setMenuOpen }) {
             </a>
           ))}
           <a className="link nav-more" href="#/calendar" onClick={() => setMenuOpen(false)}>Calendar</a>
-          <a className="link nav-more" href="#/coaches" onClick={() => setMenuOpen(false)}>Coaches</a>
           <a className="link nav-more" href="#/sponsors" onClick={() => setMenuOpen(false)}>Sponsors</a>
           <a className="link nav-more" href="#/faqs" onClick={() => setMenuOpen(false)}>FAQs</a>
           <a className="link nav-more" href="#/contact" onClick={() => setMenuOpen(false)}>Contact</a>
@@ -693,13 +692,14 @@ function FlyerModal({ flyer, onClose }) {
   )
 }
 
-function PageHero({ kicker, title, copy }) {
+function PageHero({ kicker, title, subtitle, copy, maroonTitle }) {
   return (
     <section className="page-hero">
       <div className="wrap">
-        <p className="kicker">{kicker}</p>
-        <h1 className="display">{title}</h1>
-        <p className="lead">{copy}</p>
+        {kicker ? <p className="kicker">{kicker}</p> : null}
+        <h1 className="display">{maroonTitle ? <span className="maroon">{title}</span> : title}</h1>
+        {subtitle ? <p className="page-hero-subtitle">{subtitle}</p> : null}
+        {copy ? <p className="lead">{copy}</p> : null}
       </div>
     </section>
   )
@@ -1010,8 +1010,9 @@ function PageBody({ page, onOpenFlyer }) {
     return (
       <>
         <PageHero
-          kicker="The Maroon Way"
-          title="About"
+          title="The Maroon Way"
+          maroonTitle
+          subtitle="About the Austin Maroons Lacrosse Program"
           copy="Loyalty, Tradition, and Toughness, and the youth training philosophy behind them."
         />
         <Values />
